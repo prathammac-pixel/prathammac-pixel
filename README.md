@@ -21,7 +21,6 @@ I'm an enthusiastic aspiring software developer passionate about technology, pro
 
 - 💻 Exploring the world of software development.
 - 🐍 Learning and working with Python.
-- 🤖 Interested in Artificial Intelligence and emerging technologies.
 - 🌐 Exploring Web Development and modern technologies.
 - 🎯 Focused on building practical projects and growing as a developer.
 
