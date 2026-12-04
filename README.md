@@ -13,29 +13,11 @@
 
 <br/>
 
-<!-- TECHNOLOGY LABELS -->
-
-<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Artificial-Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Web-Development-00C7B7?style=for-the-badge&logo=html5&logoColor=white" />
 
 </div>
 
 <!-- END PROFILE BANNER -->
 
-<div align="center">
-
-# 👋 Hey, I'm Pratham Suryawanshi
-
-### Aspiring Software Developer | Python Developer | AI Enthusiast
-
-Building ideas into reality through code.
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Learning+Web+Development+%F0%9F%8C%90;Always+Learning.+Always+Building.+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
-
-</div>
 
 ---
 
