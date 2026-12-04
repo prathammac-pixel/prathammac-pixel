@@ -1,6 +1,30 @@
 
 <div align="center">
 
+<!-- PROFILE BANNER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:090979,50:17175e,100:00d4ff&text=PRATHAM%20SURYAWANSHI&fontSize=45&fontColor=ffffff&fontAlignY=45&desc=ASPIRING%20SOFTWARE%20DEVELOPER%20%7C%20PYTHON%20%7C%20AI%20%7C%20WEB%20DEVELOPMENT&descSize=13&descAlignY=65&animation=fadeIn&stroke=00d4ff&strokeWidth=1" />
+
+<br/>
+
+<!-- ANIMATED INTRODUCTION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Reality.;Learning+%7C+Building+%7C+Innovating" alt="Typing SVG" />
+
+<br/>
+
+<!-- TECHNOLOGY LABELS -->
+
+<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Artificial-Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Web-Development-00C7B7?style=for-the-badge&logo=html5&logoColor=white" />
+
+</div>
+
+<!-- END PROFILE BANNER -->
+
+<div align="center">
+
 # 👋 Hey, I'm Pratham Suryawanshi
 
 ### Aspiring Software Developer | Python Developer | AI Enthusiast
